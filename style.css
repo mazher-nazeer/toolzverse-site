@@ -5,12 +5,12 @@ a{color:#4f46e5}
 header{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:#1e293b;text-decoration:none}
-.brand img{width:36px;height:36px}
+.brand img{width:40px;height:40px}
 .brand span{background:linear-gradient(90deg,#6366f1,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
 nav a{margin-left:20px;color:#475569;text-decoration:none;font-weight:500}
 nav a:hover,nav a[aria-current]{color:#4f46e5}
-.hero{text-align:center;padding:80px 0 60px;background:linear-gradient(135deg,#eef2ff,#ecfeff)}
-.hero img{width:96px;height:96px}
+.hero{text-align:center;padding:80px 0 60px;background:url(pattern.svg),linear-gradient(135deg,#eef2ff,#ecfeff)}
+.hero img{width:140px;height:140px}
 .hero h1{font-size:clamp(2rem,5vw,3rem);margin:16px 0 8px}
 .hero p{font-size:1.15rem;color:#475569;max-width:600px;margin:0 auto}
 .btn{display:inline-block;margin-top:24px;padding:12px 24px;border-radius:999px;background:linear-gradient(90deg,#6366f1,#06b6d4);color:#fff;text-decoration:none;font-weight:600}
